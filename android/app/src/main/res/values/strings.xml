@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Mobile Nasabah</string>
+    <string name="title_activity_main">Mobile Nasabah</string>
+    <string name="package_name">com.secore.nasabah</string>
+    <string name="custom_url_scheme">com.secore.nasabah</string>
+</resources>

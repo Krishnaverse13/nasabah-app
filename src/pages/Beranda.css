@@ -1,0 +1,138 @@
+.beranda-toolbar {
+  --background: linear-gradient(135deg, #0d47a1, #1976d2);
+  --color: #fff;
+  --border-width: 0;
+}
+
+.beranda-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 64px 0;
+  color: #546e7a;
+}
+
+.beranda-error {
+  text-align: center;
+  padding: 48px 24px;
+  color: #c62828;
+}
+
+.beranda-error button {
+  background: #0d47a1;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+.beranda-saldo {
+  background: linear-gradient(135deg, #0d47a1, #1976d2);
+  color: #fff;
+  padding: 24px 20px 28px;
+}
+
+.beranda-saldo-label {
+  display: block;
+  font-size: 12px;
+  opacity: 0.85;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.beranda-saldo-angka {
+  display: block;
+  font-size: 32px;
+  font-weight: 700;
+  margin-top: 6px;
+}
+
+.beranda-saldo-baris {
+  display: flex;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.beranda-saldo-baris > div {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.14);
+  border-radius: 10px;
+  padding: 10px 8px;
+  text-align: center;
+}
+
+.beranda-saldo-baris span {
+  display: block;
+  font-size: 11px;
+  opacity: 0.85;
+}
+
+.beranda-saldo-baris strong {
+  display: block;
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.beranda-merah {
+  color: #ffcdd2;
+}
+
+.beranda-isi {
+  padding: 16px 16px 32px;
+}
+
+.beranda-judul {
+  font-size: 14px;
+  font-weight: 700;
+  color: #37474f;
+  margin: 18px 0 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.beranda-kosong {
+  color: #90a4ae;
+  font-size: 13px;
+  margin: 4px 0;
+}
+
+.beranda-list {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.beranda-list ion-item {
+  --padding-start: 14px;
+  --inner-padding-end: 14px;
+}
+
+.beranda-list h2 {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.beranda-list p {
+  font-size: 12px;
+  color: #78909c;
+}
+
+.beranda-saldo-kanan {
+  text-align: right;
+}
+
+.beranda-saldo-kanan h2 {
+  color: #0d47a1;
+}
+
+.beranda-catatan {
+  margin-top: 24px;
+  --background: #fff8e1;
+}
+
+.beranda-catatan ion-card-content {
+  font-size: 13px;
+  color: #5d4037;
+}

@@ -1,0 +1,85 @@
+.login-header ion-toolbar {
+  --background: linear-gradient(135deg, #0d47a1, #1976d2);
+  --color: #fff;
+  --border-width: 0;
+}
+
+.login-content {
+  --background: linear-gradient(180deg, #0d47a1 0%, #e3f2fd 45%, #f5f7fa 100%);
+}
+
+.login-hero {
+  text-align: center;
+  padding: 40px 24px 24px;
+  color: #fff;
+}
+
+.login-logo {
+  font-size: 56px;
+  line-height: 1;
+}
+
+.login-hero h1 {
+  margin: 14px 0 4px;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.login-hero p {
+  margin: 0;
+  opacity: 0.85;
+  font-size: 14px;
+}
+
+.login-form {
+  padding: 8px 20px 32px;
+  max-width: 420px;
+  margin: 0 auto;
+}
+
+.login-list {
+  background: transparent;
+  margin-bottom: 16px;
+}
+
+.login-item {
+  --background: #ffffff;
+  --border-radius: 12px;
+  margin-bottom: 12px;
+  --padding-start: 16px;
+  --inner-padding-end: 16px;
+}
+
+.login-btn {
+  --border-radius: 12px;
+  height: 48px;
+  font-weight: 600;
+}
+
+.login-server {
+  margin-top: 18px;
+  text-align: center;
+}
+
+.login-server-toggle {
+  background: none;
+  border: none;
+  color: #546e7a;
+  font-size: 13px;
+  text-decoration: underline;
+  cursor: pointer;
+  padding: 6px;
+}
+
+.login-server .login-item {
+  margin-top: 10px;
+  text-align: left;
+}
+
+.login-note {
+  display: block;
+  margin-top: 24px;
+  text-align: center;
+  font-size: 12px;
+  color: #78909c;
+}

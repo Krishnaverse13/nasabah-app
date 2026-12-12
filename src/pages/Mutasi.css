@@ -1,0 +1,136 @@
+.mutasi-toolbar {
+  --background: linear-gradient(135deg, #0d47a1, #1976d2);
+  --color: #fff;
+  --border-width: 0;
+}
+
+.mutasi-kepala {
+  background: linear-gradient(135deg, #0d47a1, #1976d2);
+  color: #fff;
+  padding: 14px 16px 18px;
+}
+
+.mutasi-norek {
+  font-size: 13px;
+  opacity: 0.9;
+  word-break: break-all;
+}
+
+.mutasi-ringkas {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.mutasi-ringkas > div {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.14);
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.mutasi-ringkas span {
+  display: block;
+  font-size: 11px;
+  opacity: 0.85;
+}
+
+.mutasi-ringkas strong {
+  display: block;
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.mutasi-filter {
+  display: flex;
+  gap: 10px;
+  align-items: flex-end;
+  padding: 12px 16px;
+  background: #f5f7fa;
+  position: sticky;
+  top: 0;
+  z-index: 5;
+}
+
+.mutasi-filter label {
+  flex: 1;
+  font-size: 11px;
+  color: #546e7a;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.mutasi-filter input,
+.mutasi-filter ion-select {
+  font-size: 13px;
+  background: #fff;
+  border: 1px solid #cfd8dc;
+  border-radius: 8px;
+  padding: 8px;
+  height: 38px;
+}
+
+.mutasi-reset {
+  background: #eceff1;
+  border: none;
+  border-radius: 8px;
+  padding: 0 14px;
+  height: 38px;
+  font-size: 13px;
+  color: #37474f;
+  cursor: pointer;
+}
+
+.mutasi-loading,
+.mutasi-kosong {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 56px 24px;
+  color: #78909c;
+  text-align: center;
+}
+
+.mutasi-list ion-item {
+  --padding-start: 16px;
+  --inner-padding-end: 16px;
+}
+
+.mutasi-label h2 {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.mutasi-label p {
+  font-size: 12px;
+  color: #90a4ae;
+}
+
+.mutasi-kanan {
+  text-align: right;
+}
+
+.mutasi-kanan strong {
+  font-size: 14px;
+  display: block;
+}
+
+.mutasi-kanan p {
+  font-size: 11px;
+  color: #90a4ae;
+}
+
+.mutasi-masuk {
+  color: #2e7d32;
+}
+
+.mutasi-keluar {
+  color: #c62828;
+}
+
+.mutasi-lainnya {
+  padding: 16px;
+  padding-bottom: 32px;
+}

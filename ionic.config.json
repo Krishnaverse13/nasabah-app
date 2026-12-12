@@ -1,0 +1,7 @@
+{
+  "name": "nasabah-app",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
